@@ -48,19 +48,71 @@ public class ArrayTasks {
 //        }
 
 //        Task 6  İstifadəçi bir ədəd daxil edir. Bu ədəd arraydadırsa indeksini, yoxdursa "Tapılmadı" yaz.
-        System.out.println("Please enter the number: ");
-        int number = new Scanner(System.in).nextInt();
-        int[] numbers = {2, 5, 6, 8, 4, 9};
-        boolean isContain = true;
+//        System.out.println("Please enter the number: ");
+//        int number = new Scanner(System.in).nextInt();
+//        int[] numbers = {2, 5, 6, 8, 4, 9};
+//        boolean isContain = true;
+//        for (int i = 0; i < numbers.length; i++) {
+//            if (number == numbers[i]) {
+//                System.out.println(i);
+//                isContain = false;
+//                break;
+//            }
+//        }
+//        if (isContain) {
+//            System.out.println("there isn't a number in the array");
+//        }
+
+//        //        Task 1 Verilmiş array-i artan (ascending) və azalan (descending) qaydada sırala
+//        int[] numbers = {2, 7, 3, 9, 1, 6, 5, 8};
+//        int rookie;
+//        for (int i = 0; i < numbers.length; i++) {
+//            for (int j = i+1; j < numbers.length; j++) {
+//                if (numbers[i] > numbers[j]) {
+//                    rookie = numbers[i];
+//                    numbers[i] = numbers[j];
+//                    numbers[j] = rookie;
+//
+//                }
+//            }
+//        }
+//
+//        System.out.println(Arrays.toString(numbers));
+//        AZALANDA DA < ISARESI
+
+//        Task 2 İki indeksdəki elementlərin yerini dəyişilməsi(Swap):
+//        İstifadəçidən 2 indeks al və həmin indekslərdəki qiymətlərin yerini dəyiş
+//        System.out.println("Please enter the 2 number: ");
+//        Scanner s = new Scanner(System.in);
+//        int number1 = s.nextInt();
+//        int number2 = s.nextInt();
+//        int[] numbers = {2, 7, 3, 9, 1, 6, 5, 8};
+//        int rookie = numbers[number1];
+//         numbers[number1] = numbers[number2];
+//        numbers[number2] = rookie;
+//        System.out.println(Arrays.toString(numbers));
+
+//        Task 3 Array-dən yalnız cüt ədədləri saxla, tək ədədləri sil.
+        int[] numbers = {2, 7, 3, 9, 1, 6, 5, 8};
+        int count = 0;
         for (int i = 0; i < numbers.length; i++) {
-            if (number == numbers[i]) {
-                System.out.println(i);
-                isContain = false;
-                break;
+            if (numbers[i] % 2 == 0) {
+              count++;
             }
         }
-        if (isContain) {
-            System.out.println("there isn't a number in the array");
+        int[] evenNumbers = new int[count];
+        int index = 0;
+        for (int i = 0; i < numbers.length; i++) {
+            if (numbers[i] % 2 == 0) {
+                evenNumbers[index] = numbers[i];
+                index++;
+
+            }
         }
+        System.out.println(Arrays.toString(evenNumbers));
+
+
+
+
     }
 }
