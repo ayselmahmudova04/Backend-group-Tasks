@@ -93,26 +93,68 @@ public class ArrayTasks {
 //        System.out.println(Arrays.toString(numbers));
 
 //        Task 3 Array-dən yalnız cüt ədədləri saxla, tək ədədləri sil.
-        int[] numbers = {2, 7, 3, 9, 1, 6, 5, 8};
-        int count = 0;
-        for (int i = 0; i < numbers.length; i++) {
-            if (numbers[i] % 2 == 0) {
-              count++;
+//        int[] numbers = {2, 7, 3, 9, 1, 6, 5, 8};
+//        int count = 0;
+//        for (int i = 0; i < numbers.length; i++) {
+//            if (numbers[i] % 2 == 0) {
+//                count++;
+//            }
+//        }
+//        int[] evenNumbers = new int[count];
+//        int index = 0;
+//        for (int i = 0; i < numbers.length; i++) {
+//            if (numbers[i] % 2 == 0) {
+//                evenNumbers[index] = numbers[i];
+//                index++;
+//
+//            }
+//        }
+//        System.out.println(Arrays.toString(evenNumbers));
+
+
+//TASK 4 İkinci ən böyük element: Tam ədədlərdən ibarət array verilib. Arrayı sıralamadan
+// ikinci ən böyük elementi tapın.
+
+//        int[] arr = {10,10,10,10};
+//        int max = Integer.MIN_VALUE;
+//        int secondMax = Integer.MIN_VALUE;
+//        for (int i = 0; i < arr.length; i++) {
+//            if (arr[i]>max){
+//                secondMax=max;
+//                max = arr[i];
+//            } else if (arr[i]>secondMax && arr[i]<max) {
+//                secondMax =arr[i];
+//            }
+//        }
+//
+//        if (secondMax == Integer.MIN_VALUE) {
+//            System.out.println("İkinci ən böyük element yoxdur.");
+//        } else {
+//            System.out.println("İkinci ən böyük element: " + secondMax);
+//        }
+
+//        TASK 5 Dublikatları silmək: Sıralanmış arraydan təkrarlanan elementləri
+//        silin və yalnız unikal elementlərdən ibarət yeni array qaytarın.
+        int[] arr = {4, 6, 9, 9, 10, 10, 10, 15};
+        int count = 1;
+
+        for (int i = 0; i < arr.length-1; i++) {
+            if (arr[i]!=arr[i+1]){
+                count++;
             }
         }
-        int[] evenNumbers = new int[count];
-        int index = 0;
-        for (int i = 0; i < numbers.length; i++) {
-            if (numbers[i] % 2 == 0) {
-                evenNumbers[index] = numbers[i];
-                index++;
+        int [] numbers = new int[count];
+        numbers[0]=arr[0];
+        int index =1;
+        for (int i = 0; i < arr.length-1; i++) {
 
-            }
+                if (arr[i] != arr[i+1] ){
+                    numbers[index]=arr[i+1];
+                    index++;
+                }
+
         }
-        System.out.println(Arrays.toString(evenNumbers));
-
-
-
+        System.out.println(Arrays.toString(numbers));
 
     }
 }
